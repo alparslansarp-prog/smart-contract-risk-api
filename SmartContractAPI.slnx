@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartContractAPI.Application/SmartContractAPI.Application.csproj" />
+  <Project Path="SmartContractAPI.Core/SmartContractAPI.Core.csproj" />
+  <Project Path="SmartContractAPI.Infrastructure/SmartContractAPI.Infrastructure.csproj" />
+  <Project Path="SmartContractAPI.Web/SmartContractAPI.Web.csproj" />
+</Solution>

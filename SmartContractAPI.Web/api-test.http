@@ -1,0 +1,22 @@
+### Yeni Şirket ve Finansal Analiz Ekleme İsteği
+POST http://localhost:5046/api/companies
+Content-Type: application/json
+
+{
+  "name": "Büyüktaş İnşaat ve Yapı A.Ş.",
+  "taxNumber": "1234567890",
+  "industry": "İnşaat",
+  "altmanZScore": 3.15,
+  "springateScore": 1.25,
+  "esgPerformanceScore": 82.50
+}
+### Yeni Doküman Yükleme ve AI Analizi
+POST http://localhost:5046/api/documents
+Content-Type: application/json
+
+{
+  "companyId": "5f76fa5c-fb78-4fa2-a5ac-e609d34f0399",
+  "title": "Taşeron Sözleşmesi - 2026",
+  "documentType": "Sözleşme",
+  "content": "Bu projede iflas riski taşıyan taşeronlar kullanılmamalıdır, aksi takdirde sözleşme feshedilecektir."
+}
